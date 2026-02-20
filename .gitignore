@@ -1,0 +1,11 @@
+# Build (WinForms/.NET)
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Outros
+*.log
